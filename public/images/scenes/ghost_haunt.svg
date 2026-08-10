@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="100%" height="100%">
+  <defs>
+    <!-- Deep Horror Hmong Mountain Gradient -->
+    <radialGradient id="hmongGhostBg" cx="50%" cy="40%" r="85%">
+      <stop offset="0%" stop-color="#3F0914"/>
+      <stop offset="45%" stop-color="#140308"/>
+      <stop offset="100%" stop-color="#040105"/>
+    </radialGradient>
+
+    <!-- Intense Red Spirit Glow Filter -->
+    <filter id="spiritGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Silver Metal Glow -->
+    <filter id="silverGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Eye Glow -->
+    <filter id="redEyeGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Scanline Texture -->
+    <pattern id="scanlines" width="100" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="100" y2="0" stroke="#000000" stroke-width="1.2" opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <!-- Dark Background -->
+  <rect width="800" height="520" fill="url(#hmongGhostBg)"/>
+
+  <!-- Eerie Mountain Fog & Red Tassels in Mist -->
+  <path d="M 0 380 Q 200 300 400 370 T 800 360 L 800 520 L 0 520 Z" fill="#8B1E2F" opacity="0.3"/>
+  <path d="M 0 420 Q 250 350 500 420 T 800 400 L 800 520 L 0 520 Z" fill="#E11D48" opacity="0.2"/>
+
+  <!-- Sacred Red Threads Hanging in the Mist -->
+  <path d="M 120 0 L 140 280 M 240 0 L 220 320 M 680 0 L 660 300 M 560 0 L 580 340" stroke="#E11D48" stroke-width="2" opacity="0.6" stroke-dasharray="8 4"/>
+
+  <!-- AUTHENTIC HMONG SPIRIT APPARITION (ผีป่า / Dab ร้าย) -->
+  <g filter="url(#spiritGlow)">
+    <!-- Dark Hmong Traditional Robe Body -->
+    <path d="M 400 130 
+             C 320 130 270 200 240 310 
+             C 220 380 180 470 140 520 
+             L 660 520 
+             C 620 470 580 380 560 310 
+             C 530 200 480 130 400 130 Z" 
+          fill="#0D1117" 
+          stroke="#8B1E2F" 
+          stroke-width="2.5"/>
+
+    <!-- Traditional Hmong Collar Pattern (ป๊าต๋บ Embroidery Accent) -->
+    <path d="M 330 310 L 400 380 L 470 310 L 440 290 L 400 330 L 360 290 Z" fill="#8B1E2F" stroke="#F59E0B" stroke-width="2"/>
+  </g>
+
+  <!-- TRADITIONAL HMONG SILVER NECK RING (Xauv - เครื่องเงินม้ง) -->
+  <g filter="url(#silverGlow)">
+    <ellipse cx="400" cy="295" rx="95" ry="32" fill="none" stroke="#E2E8F0" stroke-width="7" opacity="0.9"/>
+    <ellipse cx="400" cy="295" rx="80" ry="26" fill="none" stroke="#94A3B8" stroke-width="4" opacity="0.8"/>
+    <!-- Silver Pendant Coins hanging from Xauv -->
+    <circle cx="345" cy="330" r="7" fill="#CBD5E1" stroke="#475569"/>
+    <circle cx="400" cy="338" r="9" fill="#F1F5F9" stroke="#475569"/>
+    <circle cx="455" cy="330" r="7" fill="#CBD5E1" stroke="#475569"/>
+  </g>
+
+  <!-- GHASTLY PALE HMONG GHOST HEAD -->
+  <g filter="url(#spiritGlow)">
+    <!-- Face Silhouette -->
+    <path d="M 400 90 
+             C 335 90 310 145 305 205 
+             C 300 255 330 285 400 295 
+             C 470 285 500 255 495 205 
+             C 490 145 465 90 400 90 Z" 
+          fill="#1E293B" 
+          stroke="#E11D48" 
+          stroke-width="2"
+          opacity="0.95"/>
+  </g>
+
+  <!-- TRADITIONAL HMONG HEADDRESS / TURBAN (หมวกผ้าปักม้งแถบแดง) -->
+  <g filter="url(#spiritGlow)">
+    <!-- Turban Base -->
+    <path d="M 300 135 C 320 80 480 80 500 135 C 520 100 480 55 400 55 C 320 55 280 100 300 135 Z" fill="#090D16" stroke="#8B1E2F" stroke-width="2"/>
+    <!-- Red Fabric Turban Band with Hmong Embroidery Pattern -->
+    <path d="M 305 130 Q 400 105 495 130 L 490 150 Q 400 125 310 150 Z" fill="#8B1E2F" stroke="#F59E0B" stroke-width="1.5"/>
+    <!-- Hanging Red Ribbons on Side -->
+    <path d="M 305 140 Q 280 190 270 260 M 495 140 Q 520 190 530 260" stroke="#E11D48" stroke-width="4" stroke-dasharray="10 4"/>
+  </g>
+
+  <!-- HMONG ANCIENT GEOMETRIC SPIRIT TATTOOS ON CHEEKS (ลายอักขระม้ง) -->
+  <g stroke="#E11D48" stroke-width="2" opacity="0.75" fill="none">
+    <!-- Left Cheek Shaman Pattern -->
+    <polygon points="325,210 340,210 332,225"/>
+    <line x1="320" y1="235" x2="345" y2="235"/>
+    <!-- Right Cheek Shaman Pattern -->
+    <polygon points="475,210 460,210 468,225"/>
+    <line x1="480" y1="235" x2="455" y2="235"/>
+    <!-- Forehead Spirit Mark -->
+    <path d="M 390 120 L 400 105 L 410 120 L 400 135 Z" fill="#8B1E2F"/>
+  </g>
+
+  <!-- SUNKEN EYE SOCKETS & GLOWING RED DEMONIC EYES -->
+  <g filter="url(#redEyeGlow)">
+    <!-- Eye Sockets -->
+    <ellipse cx="355" cy="180" rx="20" ry="14" fill="#030002" stroke="#8B1E2F" stroke-width="2"/>
+    <ellipse cx="445" cy="180" rx="20" ry="14" fill="#030002" stroke="#8B1E2F" stroke-width="2"/>
+
+    <!-- Red Glowing Pupils -->
+    <circle cx="355" cy="180" r="8" fill="#FF0033"/>
+    <circle cx="355" cy="180" r="3" fill="#FFFFFF"/>
+    <circle cx="445" cy="180" r="8" fill="#FF0033"/>
+    <circle cx="445" cy="180" r="3" fill="#FFFFFF"/>
+  </g>
+
+  <!-- GHASTLY SCREAMING MOUTH -->
+  <g filter="url(#redEyeGlow)">
+    <path d="M 360 235 Q 400 220 440 235 Q 450 280 400 290 Q 350 280 360 235 Z" fill="#000000" stroke="#E11D48" stroke-width="2"/>
+    <!-- Teeth -->
+    <polygon points="380,235 387,252 394,235" fill="#E2E8F0"/>
+    <polygon points="406,235 413,252 420,235" fill="#E2E8F0"/>
+  </g>
+
+  <!-- Scanlines Overlay -->
+  <rect width="800" height="520" fill="url(#scanlines)"/>
+
+  <!-- Culturally Authentic Ghost Header Banner -->
+  <rect x="90" y="445" width="620" height="54" rx="27" fill="#7F1D1D" stroke="#F59E0B" stroke-width="2.5" filter="url(#redEyeGlow)"/>
+  <text x="400" y="480" font-family="'Prompt', sans-serif" font-size="20" font-weight="900" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.5">
+    👻 วิญญาณผีกองกอยม้ง ปรากฏตัวหลอกหลอน!
+  </text>
+</svg>
